@@ -1,0 +1,12 @@
+﻿{
+  "ConnectionStrings": {
+    Server=tcp:127.0.0.1,1433;Database=ReclamosDb;Trusted_Connection=True;MultipleActiveResultSets=true;Encrypt=False;TrustServerCertificate=True
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}

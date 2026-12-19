@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\models\\categoriasreclamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\models\\categoriasreclamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\models\\reclamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\models\\reclamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\models\\estadoreclamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\models\\estadoreclamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\data\\reclamoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\data\\reclamoscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\dtos\\reclamocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\dtos\\reclamocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|c:\\users\\usuario\\source\\repos\\reclamosapi\\reclamosapi\\dtos\\reclamoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{622E8864-F6DF-47DA-B4E4-6F30478334F8}|ReclamosApi\\ReclamosApi.csproj|solutionrelative:reclamosapi\\dtos\\reclamoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReclamosContext.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Data\\ReclamosContext.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Data\\ReclamosContext.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Data\\ReclamosContext.cs",
+              "RelativeToolTip": "ReclamosApi\\Data\\ReclamosContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:38:14.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reclamo.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\Reclamo.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Models\\Reclamo.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\Reclamo.cs",
+              "RelativeToolTip": "ReclamosApi\\Models\\Reclamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:32:17.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EstadoReclamo.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\EstadoReclamo.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Models\\EstadoReclamo.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\EstadoReclamo.cs",
+              "RelativeToolTip": "ReclamosApi\\Models\\EstadoReclamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:30:27.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ReclamosApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\appsettings.json",
+              "RelativeToolTip": "ReclamosApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T00:22:15.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Program.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Program.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Program.cs",
+              "RelativeToolTip": "ReclamosApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:52:28.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "ReclamosApi\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:58:29.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriasReclamos.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\CategoriasReclamos.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\Models\\CategoriasReclamos.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\Models\\CategoriasReclamos.cs",
+              "RelativeToolTip": "ReclamosApi\\Models\\CategoriasReclamos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:27:14.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReclamoCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\DTOs\\ReclamoCreateDto.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\DTOs\\ReclamoCreateDto.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\DTOs\\ReclamoCreateDto.cs",
+              "RelativeToolTip": "ReclamosApi\\DTOs\\ReclamoCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:48:46.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReclamoResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\DTOs\\ReclamoResponseDto.cs",
+              "RelativeDocumentMoniker": "ReclamosApi\\DTOs\\ReclamoResponseDto.cs",
+              "ToolTip": "C:\\Users\\usuario\\source\\repos\\ReclamosApi\\ReclamosApi\\DTOs\\ReclamoResponseDto.cs",
+              "RelativeToolTip": "ReclamosApi\\DTOs\\ReclamoResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T00:51:23.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
